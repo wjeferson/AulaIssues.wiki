@@ -1,0 +1,2 @@
+A instalação do sistema será feita através de um programa executável que estará disponível no site www.issueteste.com.br 
+Ao baixar o exe na opção de downloads do site, o usuário abrirá o arquivo install.exe e seguirá as instruções do guia de instalação permitindo o acesso de usuário administrador do sistema.
